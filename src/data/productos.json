@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "nombre": "Laptop Dell XPS 13",
+    "categoria": "Computadoras",
+    "precio_compra": 800,
+    "precio_venta": 1080,
+    "stock": 15
+  },
+  {
+    "id": 2,
+    "nombre": "Monitor LG 27 4K",
+    "categoria": "Monitores",
+    "precio_compra": 350,
+    "precio_venta": 472.5,
+    "stock": 8
+  },
+  {
+    "id": 3,
+    "nombre": "Teclado Mecánico Corsair",
+    "categoria": "Periféricos",
+    "precio_compra": 150,
+    "precio_venta": 202.5,
+    "stock": 25
+  },
+  {
+    "id": 4,
+    "nombre": "Ratón Logitech MX Master",
+    "categoria": "Periféricos",
+    "precio_compra": 99,
+    "precio_venta": 133.65,
+    "stock": 30
+  },
+  {
+    "id": 5,
+    "nombre": "Auriculares Sony WH-1000XM5",
+    "categoria": "Audio",
+    "precio_compra": 400,
+    "precio_venta": 540,
+    "stock": 12
+  },
+  {
+    "id": 6,
+    "nombre": "SSD Samsung 1TB",
+    "categoria": "Almacenamiento",
+    "precio_compra": 80,
+    "precio_venta": 108,
+    "stock": 20
+  },
+  {
+    "id": 7,
+    "nombre": "Webcam Logitech 4K",
+    "categoria": "Cámaras",
+    "precio_compra": 120,
+    "precio_venta": 162,
+    "stock": 10
+  },
+  {
+    "id": 8,
+    "nombre": "Hub USB Anker 7 puertos",
+    "categoria": "Accesorios",
+    "precio_compra": 45,
+    "precio_venta": 60.75,
+    "stock": 35
+  },
+  {
+    "id": 9,
+    "nombre": "Tarjeta Gráfica RTX 4060",
+    "categoria": "Componentes",
+    "precio_compra": 300,
+    "precio_venta": 405,
+    "stock": 5
+  },
+  {
+    "id": 10,
+    "nombre": "Procesador Intel i7-13700K",
+    "categoria": "Componentes",
+    "precio_compra": 420,
+    "precio_venta": 567,
+    "stock": 7
+  }
+]
